@@ -1,0 +1,18 @@
+# Node / JS dependencies
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# Hardhat artifacts/cache
+blockchain/artifacts/
+blockchain/cache/
+
+# Environment secrets
+.env
+.env.*
